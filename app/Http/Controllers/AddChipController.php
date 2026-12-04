@@ -33,7 +33,7 @@ class AddChipController extends Controller
             'details' => ['nullable', 'string', 'max:5000'],
             'chip_price' => ['required', 'numeric', 'min:0'],
             'chip_type' => ['required', 'string', 'max:255'],
-            'chip_image' => ['nullable', 'image', 'mimes:jpeg,jpg,png', 'max:2048'],
+            'chip_image' => ['nullable', 'image', 'mimes:jpeg,jpg,png', 'max:10240'],
         ]);
 
         $image = $request->file('chip_image');

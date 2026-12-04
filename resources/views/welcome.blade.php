@@ -113,7 +113,7 @@
                     </p>
                 </div>
 
-                <a href="#" class="text-sm font-bold text-orange-600 hover:text-orange-700">
+                <a href="{{route('chips.index')}}" class="text-sm font-bold text-orange-600 hover:text-orange-700">
                     Voir tous les produits →
                 </a>
             </div>
