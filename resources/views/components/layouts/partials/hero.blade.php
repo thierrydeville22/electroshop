@@ -1,30 +1,3 @@
-{{--<section aria-labelledby="hero-text-title" class="hero-section relative isolate overflow-hidden bg-white px-4 py-16 md:px-8 md:py-24 dark:bg-neutral-950">--}}
-{{--    <div class="mx-auto max-w-4xl text-center">--}}
-{{--        <p class="font-mono text-xs tracking-widest text-neutral-600 uppercase dark:text-neutral-400">Gamers & Pc Portables</p>--}}
-{{--        <h1 id="hero-text-title" class="mt-5 text-4xl leading-[1.05] font-semibold tracking-tighter text-balance text-neutral-950 sm:text-5xl lg:text-6xl xl:text-7xl dark:text-neutral-50"> Cartes Mères & Composants électroniques Haute qualité</h1>--}}
-{{--        <p class="mx-auto mt-6 max-w-2xl text-lg/7 text-pretty text-neutral-600 dark:text-neutral-400">Circuits imprimés, cartes mères haute performance, composants embarqués et appareils électroniques sélectionnés pour vos montages et projets.</p>--}}
-{{--        <div class="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-center">--}}
-{{--            <a href="#" class="group inline-flex h-11 cursor-pointer items-center justify-center gap-2 rounded-lg bg-zinc-950 px-5 text-[15px] font-medium whitespace-nowrap text-white shadow-xs transition-colors duration-150 hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 active:translate-y-px disabled:cursor-not-allowed dark:bg-zinc-50 dark:text-zinc-950 dark:hover:bg-zinc-200 dark:focus-visible:outline-zinc-50">Voir le catalogue<svg class="size-4 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transition-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></a>--}}
-{{--            <a href="#" class="inline-flex h-11 cursor-pointer items-center justify-center gap-2 rounded-lg bg-neutral-100 px-5 text-[15px] font-medium whitespace-nowrap text-neutral-950 transition-colors duration-150 hover:bg-neutral-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-zinc-950 active:translate-y-px dark:bg-neutral-800 dark:text-neutral-50 dark:hover:bg-neutral-700 dark:focus-visible:outline-zinc-50">Cartes mères d'occasions</a>--}}
-{{--        </div>--}}
-{{--        <ul class="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-neutral-600 dark:text-neutral-400">--}}
-{{--            <li class="flex items-center gap-1.5"><svg class="size-4 shrink-0 text-neutral-950 dark:text-neutral-50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Télévisions</li>--}}
-{{--            <li class="flex items-center gap-1.5"><svg class="size-4 shrink-0 text-neutral-950 dark:text-neutral-50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Pc bureau et portable</li>--}}
-{{--            <li class="flex items-center gap-1.5"><svg class="size-4 shrink-0 text-neutral-950 dark:text-neutral-50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Imprimantes</li>--}}
-{{--        </ul>--}}
-{{--    </div>--}}
-{{--    <div class="mx-auto mt-16 max-w-4xl border-t border-neutral-200 pt-8 text-center md:mt-20 dark:border-neutral-800">--}}
-{{--        <h2 class="text-sm text-neutral-600 dark:text-neutral-400">Research teams at 1,900 companies run their interviews on Fieldwork</h2>--}}
-{{--        <ul class="mt-6 flex flex-wrap items-center justify-center gap-x-10 gap-y-4 text-lg font-semibold tracking-tight text-neutral-600 dark:text-neutral-400">--}}
-{{--            <li>Samsung</li>--}}
-{{--            <li>Lg</li>--}}
-{{--            <li>Lenovo</li>--}}
-{{--            <li>Hp</li>--}}
-{{--            <li>Epson</li>--}}
-{{--        </ul>--}}
-{{--    </div>--}}
-{{--</section>--}}
-
 <section class="relative isolate overflow-hidden bg-[#071522]">
 
     <!-- Background circuits -->
@@ -37,20 +10,19 @@
     </div>
 
     <!-- Decorative lights -->
-    <div class="absolute -top-40 right-0 -z-10 h-[500px] w-[500px]
+    <div class="absolute -top-40 right-0 -z-10 h-125 w-125
                 rounded-full bg-orange-500/10 blur-[130px]"></div>
 
     <div class="absolute bottom-0 right-1/4 -z-10 h-64 w-64
                 rounded-full bg-cyan-500/10 blur-[100px]"></div>
 
-    <!-- Main hero -->
     <div class="mx-auto grid max-w-7xl items-center gap-12
                 px-5 py-20 lg:grid-cols-2 lg:gap-8 lg:px-8 lg:py-28">
 
-        <!-- Left content -->
         <div class="relative z-10">
 
-            <!-- Badge -->
+
+
             <div class="mb-7 inline-flex items-center gap-3 rounded-full
                         border border-orange-500/50 bg-orange-500/10
                         px-5 py-3 text-sm font-semibold text-orange-400">
@@ -65,7 +37,7 @@
                 Votre spécialiste en pièces électroniques
             </div>
 
-            <!-- Heading -->
+
             <h1 class="mb-7 text-4xl font-extrabold leading-[1.12]
                        tracking-tight text-white sm:text-5xl xl:text-6xl">
 
@@ -78,7 +50,6 @@
                 au même endroit.
             </h1>
 
-            <!-- Description -->
             <p class="mb-9 max-w-xl text-base leading-8
                       text-slate-300 sm:text-lg">
 
@@ -88,10 +59,9 @@
                 fiabilité au meilleur prix.
             </p>
 
-            <!-- Buttons -->
             <div class="flex flex-wrap items-center gap-4">
 
-                <a href="#products"
+                <a href="{{route('products.index')}}"
                    class="inline-flex items-center gap-3 rounded-xl
                           bg-orange-500 px-7 py-4 font-bold text-white
                           shadow-lg shadow-orange-500/20
@@ -131,72 +101,6 @@
                 </a>
             </div>
         </div>
-
-        <!-- Right visual -->
-        {{--        <div class="relative mx-auto w-full max-w-xl lg:max-w-none">--}}
-
-        {{--            <!-- Orange decorative shape -->--}}
-        {{--            <div class="absolute right-0 top-0 h-72 w-72--}}
-        {{--                        rounded-full bg-orange-500/20 blur-[100px]">--}}
-        {{--            </div>--}}
-
-        {{--            <!-- Image frame -->--}}
-        {{--            <div class="relative">--}}
-
-        {{--                <!-- Circuit decorative border -->--}}
-        {{--                <div class="absolute -inset-3 rounded-[2rem]--}}
-        {{--                            border border-orange-500/20--}}
-        {{--                            rotate-2"></div>--}}
-
-        {{--                <!-- Product image -->--}}
-        {{--                <div class="relative overflow-hidden rounded-3xl--}}
-        {{--                            border border-white/10 bg-[#102435]--}}
-        {{--                            shadow-2xl shadow-black/50">--}}
-
-        {{--                    <img--}}
-        {{--                        src="{{ asset('assets/illustrations/images/21PYUYB2Xng538zcL9zL0pUTtXNJEF1usD5tmFztKRHM561asrCm9-wRWDPKimnBqkHWa-nwBFAtwaJ1OGwG4tIFJgkial1-ak4UavJ84U7NJI_CN_LmIBVCPD9J653V_9YzQF53h_a8-qkh1WBi3DY-9Ev2ABHMP3GOCCSbQBjSrO1ykgyk5_vwY9tdxMT0.jpeg') }}"--}}
-        {{--                        alt="Cartes mères et composants électroniques"--}}
-        {{--                        class="h-[340px] w-full object-cover--}}
-        {{--                               sm:h-[440px] lg:h-[480px]"--}}
-        {{--                    >--}}
-
-        {{--                    <!-- Image overlay -->--}}
-        {{--                    <div class="absolute inset-0 bg-gradient-to-t--}}
-        {{--                                from-[#071522]/70 via-transparent--}}
-        {{--                                to-transparent">--}}
-        {{--                    </div>--}}
-
-        {{--                    <!-- Floating product label -->--}}
-        {{--                    <div class="absolute bottom-5 left-5--}}
-        {{--                                rounded-xl border border-white/20--}}
-        {{--                                bg-[#071522]/80 px-5 py-4--}}
-        {{--                                shadow-xl backdrop-blur-md">--}}
-
-        {{--                        <p class="text-xs font-medium uppercase--}}
-        {{--                                  tracking-widest text-orange-400">--}}
-        {{--                            Notre sélection--}}
-        {{--                        </p>--}}
-
-        {{--                        <p class="mt-1 font-bold text-white">--}}
-        {{--                            Composants électroniques--}}
-        {{--                        </p>--}}
-        {{--                    </div>--}}
-
-        {{--                    <!-- Floating chip -->--}}
-        {{--                    <div class="absolute right-5 top-5 rounded-xl--}}
-        {{--                                border border-orange-500/30--}}
-        {{--                                bg-[#071522]/80 p-3 backdrop-blur-md">--}}
-
-        {{--                        <svg class="h-8 w-8 text-orange-400"--}}
-        {{--                             viewBox="0 0 24 24" fill="none"--}}
-        {{--                             stroke="currentColor" stroke-width="1.5">--}}
-        {{--                            <rect x="7" y="7" width="10" height="10" rx="2"/>--}}
-        {{--                            <path d="M9 1v6m6-6v6M9 17v6m6-6v6M1 9h6m-6 6h6m10-6h6m-6 6h6"/>--}}
-        {{--                        </svg>--}}
-        {{--                    </div>--}}
-        {{--                </div>--}}
-        {{--            </div>--}}
-        {{--        </div>--}}
 
         <!-- Right visual / Product slider -->
         <div class="relative mx-auto w-full max-w-xl lg:max-w-none"
