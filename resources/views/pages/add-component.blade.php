@@ -1,4 +1,4 @@
-<x-layouts.guest>
+<x-layouts.guest title="Ajouter" description="devillw">
     <div id="co-steps" class="bg-neutral-100 px-4 py-8 md:px-8 md:py-12 dark:bg-neutral-950">
         <div class="mx-auto max-w-2xl lg:max-w-6xl">
             <header class="flex items-center justify-between gap-4 border-b border-neutral-950/10 pb-5 dark:border-neutral-800">

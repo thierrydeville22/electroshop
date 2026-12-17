@@ -14,7 +14,7 @@ Route::get('/acceuil', function () {
 });
 
 Route::get('/categories',[CategoryController::class,'index'])->name('categories.index');
-Route::get('/categories/{category:slug}',[CategoryController::class,'show'])->name('categories.show');
+Route::get('/categories/{category:category_slug}',[CategoryController::class,'show'])->name('categories.show');
 
 Route::get('/produits', [ProductController::class, 'index'])
     ->name('products.index');
@@ -33,6 +33,7 @@ Route::patch('/cart/{product}/update', [CartController::class, 'update'])
 
 Route::delete('/cart/{product}/remove', [CartController::class, 'remove'])
     ->name('cart.remove');
+
 Route::get('/ajouter', [AddChipController::class, 'index'])->name('add-chip.index');
 Route::post('/ajouter', [AddChipController::class, 'store'])->name('add.chip');
 Route::get('/cartes', [AddChipController::class, 'catalog'])->name('chips.index');

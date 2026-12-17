@@ -90,21 +90,6 @@
 
                 </div>
             </div>
-
-            {{-- Recherche mobile --}}
-            {{--            <form action="{{ route('products.index') }}" method="GET" class="pb-4 hidden">--}}
-
-            {{--                <div class="flex">--}}
-            {{--                    <input type="search" name="q" value="{{ request('q') }}"--}}
-            {{--                        placeholder="Rechercher un produit..."--}}
-            {{--                        class="min-w-0 flex-1 rounded-l-lg border-0 bg-white px-3 py-2.5 text-sm text-gray-900 outline-none">--}}
-
-            {{--                    <button type="submit" class="rounded-r-lg bg-orange-500 px-4 text-slate-950"--}}
-            {{--                        aria-label="Rechercher">--}}
-            {{--                        Rechercher--}}
-            {{--                    </button>--}}
-            {{--                </div>--}}
-            {{--            </form>--}}
             <div id="ps-sheet-overlay" hidden class="fixed inset-0 z-50 flex justify-center sm:items-start sm:px-6 sm:pt-[8vh] sm:pb-6">
                 <div data-sheet-close="" class="absolute inset-0 bg-neutral-950/40 backdrop-blur-xs max-sm:hidden"></div>
                 <div id="ps-sheet-panel" role="dialog" aria-modal="true" aria-labelledby="ps-sheet-title" class="relative flex h-full w-full flex-col bg-white transition duration-200 ease-out motion-reduce:transition-none sm:h-auto sm:max-h-full sm:max-w-2xl sm:rounded-2xl sm:shadow-2xl sm:ring-1 sm:ring-neutral-950/10 dark:bg-neutral-900 dark:sm:ring-neutral-800 starting:translate-y-2 starting:opacity-0">

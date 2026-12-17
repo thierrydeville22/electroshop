@@ -27,13 +27,16 @@ class CategoryController extends Controller
 
    public function show(Request $request, Category $category):View
    {
-       abort_unless($category->is_active, 404);
+       dd($category);
+//       abort_unless($category->is_active, 404);
 
        $products = $category->products()
            ->where('is_active', true)
            ->latest()
            ->paginate(12)
            ->withQueryString();
+
+       dd($products,$category);
 
        return view('pages.categories.show', compact('category', 'products'));
    }

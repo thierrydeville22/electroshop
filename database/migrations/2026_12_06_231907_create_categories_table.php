@@ -13,6 +13,12 @@ return new class extends Migration
     {
         Schema::create('categories', function (Blueprint $table) {
             $table->id();
+            $table->bigInteger('category_id')->unsigned()->unique()->index();
+            $table->uuid('category_uuid');
+            $table->bigInteger('parent_id')->default(0);
+            $table->string('category_name')->nullable();
+            $table->string('category_slug')->nullable();
+            $table->string('category_image')->nullable();
             $table->timestamps();
         });
     }

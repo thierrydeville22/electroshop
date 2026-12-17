@@ -24,8 +24,7 @@
 
                         @foreach ([
                         'pieces-tv' => 'Pièces TV',
-                        'cartes-meres-tv' => 'Cartes mères TV',
-                        'cartes-meres-pc' => 'Composant & Cartes mères PC',
+                        'composants_pc' => 'Composants PC',
                         'Alimentations' => 'Alimentations',
                         'accessoires' => 'Ecrans $ Accessoires',
     ] as $slug => $name)
@@ -45,23 +44,20 @@
                          name="Tous les produits"
                     />
                     <x-elements.links.category-link
-                         route="products.index"
+                         route="categories.show"
                          name="Pièces TV"
                     />
                     <x-elements.links.category-link
-                         route="products.index"
-                         name="Cartes Mères TV"
+                         route="categories.show"
+                         name="Composants PC"
                     />
+
                     <x-elements.links.category-link
-                         route="products.index"
-                         name="Cartes Mères PC"
-                    />
-                    <x-elements.links.category-link
-                         route="products.index"
+                         route="categories.show"
                          name="Cartes Alimentations"
                     />
                     <x-elements.links.category-link
-                         route="products.index"
+                         route="categories.show"
                          name="Écrans & Accessoires"
                     />
 
